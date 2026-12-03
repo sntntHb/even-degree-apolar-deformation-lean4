@@ -6,6 +6,7 @@ authors:
 repository-code: "https://github.com/sntntHb/even-degree-apolar-deformation-lean4"
 license: MIT
 date-released: "2026-12-03"
+doi: "10.5281/zenodo.24786353"
 keywords:
   - "Hilbert scheme of points"
   - "Artinian Gorenstein algebra"
