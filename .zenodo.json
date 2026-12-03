@@ -1,0 +1,21 @@
+{
+  "title": "Negative Resolution of Problem XIX (Odd Behaviour of Even Degrees, arXiv:2307.08777v2): Point-Detaching Flat Deformations of Even-Degree Apolar Algebras",
+  "description": "Resolution of Problem XIX (\\label{prob:evenDegree}, 'Odd behaviour of even degrees') from Joachim Jelisiejew, Open problems in deformations of Artinian algebras, Hilbert schemes and around (arXiv:2307.08777v2). For every even integer j = 2k >= 4 and every n >= 2 over an algebraically closed field of characteristic 0 or > j, every general form F of degree j possesses an explicit flat 1-parameter linear deformation splitting generically as Spec(S/Ann(tildeF_t)) disjoint-union {p_t} with a smooth simple point p_t != 0, proving [Gamma] lies on a non-elementary irreducible component strictly containing the apolar locus. Includes standalone LaTeX manuscript, pure Lean 4 v4.36.0 formalization (959 lines, zero external imports), and exact-rational Python verifier.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "Hilbert scheme of points",
+    "Artinian Gorenstein algebra",
+    "apolar algebra",
+    "elementary component",
+    "flat deformation",
+    "Lean 4",
+    "formal verification",
+    "ARXM-30168"
+  ]
+}

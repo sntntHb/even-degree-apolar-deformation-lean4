@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software or proof, please cite it using the metadata from this file."
+title: "Negative Resolution of Problem XIX (arXiv:2307.08777v2): Point-Detaching Flat Deformations of Even-Degree Apolar Algebras"
+authors:
+  - alias: "sntntHb"
+repository-code: "https://github.com/sntntHb/even-degree-apolar-deformation-lean4"
+license: MIT
+date-released: "2026-12-03"
+keywords:
+  - "Hilbert scheme of points"
+  - "Artinian Gorenstein algebra"
+  - "apolar algebra"
+  - "elementary component"
+  - "Lean 4"
+  - "ARXM-30168"
