@@ -3,6 +3,8 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4188](https://img.shields.io/badge/unsolved--science-PR%20%234188-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4188)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24786353.svg)](https://doi.org/10.5281/zenodo.24786353)
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24786351.svg)](https://doi.org/10.5281/zenodo.24786351)
 
 This repository resolves **Problem XIX (`\label{prob:evenDegree}`, *Odd behaviour of even degrees*)** (lines 827–849) of Joachim Jelisiejew, *Open problems in deformations of Artinian algebras, Hilbert schemes and around* ([arXiv:2307.08777v2](https://arxiv.org/abs/2307.08777v2)):
 
