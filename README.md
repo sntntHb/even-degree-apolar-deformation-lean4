@@ -1,5 +1,6 @@
 # Point-Detaching Flat Deformations of Even-Degree Apolar Algebras (`ARXM-30168`, Problem XIX)
 
+[![Verify Lean 4](https://github.com/sntntHb/even-degree-apolar-deformation-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/even-degree-apolar-deformation-lean4/actions/workflows/verify.yml)
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4188](https://img.shields.io/badge/unsolved--science-PR%20%234188-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4188)
